@@ -8,13 +8,15 @@ class MemberProfile
     private string $role;
     private string $bio;
     private array $skills;
+    private string $photo;
 
-    public function __construct(string $name, string $role, string $bio, array $skills)
+    public function __construct(string $name, string $role, string $bio, array $skills, string $photo = '')
     {
         $this->name   = $name;
         $this->role   = $role;
         $this->bio    = $bio;
         $this->skills = $skills;
+        $this->photo  = $photo;
     }
 
     public function getName(): string
@@ -55,5 +57,15 @@ class MemberProfile
     public function setSkills(array $skills): void
     {
         $this->skills = $skills;
+    }
+
+    public function getPhoto(): string
+    {
+        return $this->photo;
+    }
+
+    public function setPhoto(string $photo): void
+    {
+        $this->photo = $photo;
     }
 }
